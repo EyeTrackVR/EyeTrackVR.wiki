@@ -13,6 +13,10 @@ It is recommended to source parts from AliExpress as it is much cheaper
 4x Unfocused SMD IR emmiters 
 Recommend ones [from digikey here](https://www.digikey.com/en/products/detail/inolux/IN-P32ZTIR/10384796)
 
+4x IR emmiter PCB's (highly recommended) 
+
+2x 698-710ohm 1206 SMD resistor for IR emmiters (If you are not using PCB's for the emmiters then buying regular through hole resistors is acceptable)
+
 1x Higher gauge wire to power IR emitters
 
 1x USB type-A male port to power both ESPs

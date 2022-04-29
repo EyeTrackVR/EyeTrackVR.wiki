@@ -16,3 +16,18 @@ Generally can only be run on a Nvidia GPU
 
 **Method 2: RANSAC**
 This is the second method implemented
+Provides much lighter weight processing without Nvidia GPU required.
+
+**Pros:** 
+Less hardware impact
+
+Faster to load
+
+Provides as good as or better performance as InceptionNet
+
+**Cons:**
+Well positioned IR emmiters is needed for best result
+
+Requires some tweaking to get the best experience
+
+

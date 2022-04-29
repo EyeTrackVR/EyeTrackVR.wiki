@@ -6,7 +6,7 @@ It is recommended to source parts from AliExpress as it is much cheaper
 
 2x ESP-CAM-32 modules
 
-2x ov2640 160° fov IR / Night vers 75mm
+2x ov2640 160° fov IR / Night vers 75mm (850nm)
 
 1x ESP-CAM programmer/ MB
  

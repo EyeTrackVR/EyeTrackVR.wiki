@@ -2,6 +2,7 @@
 
 **Method 1: InceptionNet**
 This method was the first implemented model, it uses a machine learning algorithm to detect the pupil and track it. 
+
 **Pros:**
 
 Easier to setup
@@ -9,7 +10,8 @@ Easier to setup
 Provides decent quality tracking in varying lighting conditions and camera positions
 
 **Cons:**
-Has medium performance impact
+
+Has medium to heavy performance impact on gpu
 
 Generally can only be run on a Nvidia GPU
 
@@ -19,6 +21,7 @@ This is the second method implemented
 Provides much lighter weight processing without Nvidia GPU required.
 
 **Pros:** 
+
 Less hardware impact
 
 Faster to load
@@ -26,6 +29,7 @@ Faster to load
 Provides as good as or better performance as InceptionNet
 
 **Cons:**
+
 Well positioned IR emmiters is needed for best result
 
 Requires some tweaking to get the best experience

@@ -11,7 +11,7 @@ It is recommended to source parts from AliExpress as it is much cheaper
 1x ESP-CAM programmer/ MB
  
 4x Unfocused SMD IR emmiters 
-Recommend ones [from digikey here](https://www.digikey.com/en/products/detail/inolux/IN-P32ZTIR/10384796) (DO NOT BUY FOCUSED ONES! if they look like something you would find in a TV remote do not use them, if you aren't sure exactly what you are doing but from the digikey link)
+Recommend ones [from digikey here](https://www.digikey.com/en/products/detail/inolux/IN-P32ZTIR/10384796) (DO NOT BUY FOCUSED ONES! If they look like something you would find in a TV remote do not use them, if you aren't sure exactly what you are doing, buy them from the digikey link)
 
 4x IR emmiter PCB's (highly recommended) 
 

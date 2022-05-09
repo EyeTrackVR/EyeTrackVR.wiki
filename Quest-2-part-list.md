@@ -15,7 +15,7 @@ Recommend ones [from digikey here](https://www.digikey.com/en/products/detail/in
 
 4x IR emmiter PCB's (highly recommended) 
 
-2x 698-710ohm 1206 SMD resistors for IR emmiters (If you are not using PCB's for the emmiters then buying regular through hole resistors is acceptable)
+2x 698-710ohm or more recommend 4x 350ohm 1206 SMD resistors for IR emmiters (If you are not using PCB's for the emmiters then buying regular through hole resistors is acceptable)
 
 1x Higher gauge wire to power IR emitters
 

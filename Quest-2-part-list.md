@@ -8,7 +8,7 @@ It is recommended to source parts from AliExpress as it is much cheaper
 
 2x ov2640 160° fov IR / Night vers 75mm (850nm) [AliExpress here](https://a.aliexpress.com/_mrNbZww)
 
-1x ESP-CAM programmer/ MB 
+1x ESP-CAM programmer/ MB [AliExpress here](https://a.aliexpress.com/_mPaPgPu)
 
 All three of the above can be found in a kit from [AliExpress here](https://a.aliexpress.com/_mNSRfUe) make sure to get 2 of the 75mm-160- 850nm version.
  

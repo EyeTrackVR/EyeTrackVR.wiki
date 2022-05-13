@@ -22,6 +22,7 @@ Recommend ones [from digikey here](https://www.digikey.com/en/products/detail/in
 1x Higher gauge wire to power IR emitters
 
 1x USB type-A male port to power both ESPs
+[AliExpress here](https://a.aliexpress.com/_mOCRTcq)
 
 1x Lower gauge wire to power ESPs
 

@@ -8,7 +8,8 @@ It is recommended to source parts from AliExpress as it is much cheaper
 
 2x ov2640 160° fov IR / Night vers 75mm (850nm)
 
-1x ESP-CAM programmer/ MB
+1x ESP-CAM programmer/ MB 
+All three of the above can be found in a kit from [AliExpress here](https://a.aliexpress.com/_mNSRfUe) make sure to get the 75mm-160- 850nm version.
  
 4x Unfocused SMD IR emmiters 
 Recommend ones [from digikey here](https://www.digikey.com/en/products/detail/inolux/IN-P32ZTIR/10384796) (DO NOT BUY FOCUSED ONES! If they look like something you would find in a TV remote do not use them, if you aren't sure exactly what you are doing, buy them from the digikey link)

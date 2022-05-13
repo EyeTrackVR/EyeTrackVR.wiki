@@ -20,11 +20,12 @@ Recommend ones [from digikey here](https://www.digikey.com/en/products/detail/in
 2x 698-710ohm or more recommend 4x 350ohm 1206 SMD resistors for IR emmiters (If you are not using PCB's for the emmiters then buying regular through hole resistors is acceptable)
 
 1x Higher gauge wire to power IR emitters
-[Recommend 28-32 gauge from AliExpress here](https://a.aliexpress.com/_mK72cy6)
+[Recommend 32 gauge wire from AliExpress here](https://a.aliexpress.com/_mK72cy6)
 
 1x USB type-A male port to power both ESPs
 [AliExpress here](https://a.aliexpress.com/_mOCRTcq)
 
 1x Lower gauge wire to power ESPs
+[28 gauge wire from AliExpress here](https://a.aliexpress.com/_mK72cy6)
 
 3d printed mounts or some form of glue (not recommend but theoretically doable)

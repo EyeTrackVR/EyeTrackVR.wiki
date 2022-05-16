@@ -1,3 +1,5 @@
+#OUT DATED
+
 ## This page will describe what the current 2 different tracking methods are and what pros and cons they have to help you choose the best one.
 
 **Method 1: InceptionNet**

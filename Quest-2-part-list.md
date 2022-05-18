@@ -1,5 +1,8 @@
 ## This page will include a basic part list for building an EyeTrackVR setup for the Quest 2.
 
+### Please note that no hardware has been fully set in stone, all purchases are at your loss if hardware changes.
+
+
 It is recommended to source parts from AliExpress as it is much cheaper
 
 

@@ -35,6 +35,6 @@ Recommend ones [from Digikey here](https://www.digikey.com/en/products/detail/in
 
 1x Hot glue or another form of glue
 
-1x Soldering iron and solder
+1x Soldering iron and solder (lead free solder highly recommended)
 
 3d printed mounts or some form of glue (not recommended but theoretically doable)

@@ -20,7 +20,7 @@ Recommend ones [from Digikey here](https://www.digikey.com/en/products/detail/in
 
 4x IR emitter PCB's (highly recommended) 
 
-2x 698-710ohm or more recommend 4x 350ohm 1206 SMD resistors for IR emitters (If you are not using PCB's for the emitters then buying regular through-hole resistors is acceptable)
+2x 698-710ohm resistors or the more recommend way, 4x 350ohm 1206 SMD resistors for IR emitters (If you are not using PCB's for the emitters then buying regular through-hole resistors is acceptable)
 [357 ohm from Digikey here](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF1206FT357R/1759919) or
 [698 ohm from LCSC here](https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_FOJAN-FRC1206F6980TS_C2933749.html)
 

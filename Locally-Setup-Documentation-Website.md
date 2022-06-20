@@ -13,6 +13,8 @@ At this point, you should have Ruby, Jekyll, and Bundler installed onto your sys
 
 To launch a locally hosted instance of the documentation please clone the `docs` branch of this github repo and open it in `VSCode`. 
 
+> _You will need to restart your computer before moving on to the next section._ 
+
 Next we are going to setup the environment, this only needs to be done once. Open a terminal (within VSCode) and type the following commands:
     
     bundle config set --local path 'vendor/bundle'
@@ -22,3 +24,5 @@ To start the server type the following commands:
 
     cd docs
     bundle exec jekyll serve
+
+That's it! you're done 🥇
